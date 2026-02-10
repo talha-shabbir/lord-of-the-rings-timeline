@@ -30,10 +30,6 @@ header {
     transform: scale(1.05);
 }
 
-.event-card h3 {
-    color: #e0e0e0;
-}
-
 .event-card p {
     color: #b0b0b0;
 }
