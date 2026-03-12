@@ -1,35 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background-color: #0f0f0f;
-  color: #f5f5f5;
+    font-family: 'Cinzel', serif;
+    background-color: #0a0806;
+    color: #f0e6cc;
+    overflow-x: hidden;
 }
 
-header {
-  padding: 20px;
-  text-align: center;
-  border-bottom: 1px solid #333;
+.main-nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    transition: background 0.4s ease, padding 0.4s ease;
+    color: #f0e6cc;
 }
 
-#timeline {
-  padding: 20px;
-  max-width: 800px;
-  margin: 0 auto;
-}
-.event-card {
-    background-color: #1a1a1a;
-    border: 1px solid #444;
-    border-radius: 8px;
-    padding: 15px;
-    margin: 10px 0;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    transition: transform 0.2s;
+.main-nav.scrolled {
+    background-color: rgba(10, 8, 6, 0.95);
+    padding: 10px 50px;
+    border-bottom: 1px solid #c9a84c;
 }
 
-.event-card:hover {
-    transform: scale(1.05);
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
 }
 
-.event-card p {
-    color: #b0b0b0;
+.nav-links a {
+    text-decoration: none;
+    color: inherit;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../images/rivendell.webp') center/cover;
+    z-index: 0;
+    animation: slowZoom 20s infinite alternate;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+#logo-canvas {
+    width: 350px;
+    max-width: 90%;
+    height: auto;
+    filter: drop-shadow(0 0 15px rgba(201, 168, 76, 0.6));
+    animation: fadeIn 2s ease-in;
+}
+
+.hero-subtitle {
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: #c9a84c;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-divider {
+    width: 100px;
+    height: 2px;
+    background-color: #c9a84c;
+    margin: 20px auto;
+}
+
+.hero-description {
+    font-family: 'Jost', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #c8bfa8;
+}
+
+.hero-cta {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 30px;
+    border: 1px solid #c9a84c;
+    color: #c9a84c;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.hero-cta:hover {
+    background-color: #c9a84c;
+    color: #0a0806;
+}
+
+@keyframes slowZoom {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 24px;
+    }
 }

@@ -1,21 +1,47 @@
+const nav = document.querySelector('.main-nav');
 
-const timeline = document.getElementById('timeline');
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 100) {
+        nav.classList.add('scrolled');
+    } else {
+        nav.classList.remove('scrolled');
+    }
+});
 
-events.forEach(event =>  {
+const logoImg = document.getElementById("logo-source");
+const logoCanvas = document.getElementById("logo-canvas");
 
-    const card = document.createElement('article');
-    card.classList.add("event-card");
+function processLogo() {
+    logoCanvas.width = logoImg.naturalWidth;
+    logoCanvas.height = logoImg.naturalHeight;
 
-    card.innerHTML = `
-    <div class="event-header">
-      <h2 class="event-title">${event.title}</h2>
-      <span class="event-year">${event.year}</span>
-    </div>
-    <div class="event-body">
-      <p class="event-location"><strong>Location:</strong> ${event.location}</p>
-      <p class="event-description">${event.description}</p>
-    </div>
-  `;
+    const ctx = logoCanvas.getContext("2d");
 
-  timeline.appendChild(card);
-})
+    ctx.drawImage(logoImg, 0, 0);
+
+    const imageData = ctx.getImageData(0, 0, logoCanvas.width, logoCanvas.height);
+    const pixels = imageData.data;
+
+    for (let i = 0; i < pixels.length; i += 4) {
+        let r = pixels[i];
+        let g = pixels[i + 1];
+        let b = pixels[i + 2];
+
+        const minColor = Math.min(r, g, b);
+        const darkness = 255 - minColor;
+
+        pixels[i] = 255;
+        pixels[i + 1] = 255;
+        pixels[i + 2] = 255;
+        
+        pixels[i + 3] = darkness; 
+    }
+
+    ctx.putImageData(imageData, 0, 0);
+}
+
+if (logoImg.complete) {
+    processLogo();
+} else {
+    logoImg.addEventListener("load", processLogo);
+}
