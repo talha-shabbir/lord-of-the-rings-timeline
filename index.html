@@ -1,17 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Third Age — Lord of the Rings Timeline</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;700&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;700&family=Jost:wght@300;400&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="./css/main.css">
 </head>
+
 <body>
     <nav class="main-nav">
-        <div class="nav-brand">The Third Age</div>
+        <div class="nav-brand">The Third Age of Middle Earth</div>
         <ul class="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="https://github.com/talha-shabbir" target="_blank">GitHub</a></li>
@@ -25,18 +29,65 @@
                 <img src="./images/logo.jpg" id="logo-source" style="display: none;" alt="Lord of the Rings Logo">
                 <canvas id="logo-canvas" aria-hidden="true"></canvas>
             </div>
-            <p class="hero-subtitle">Interactive Historical Archive</p>
+
             <h1>The Third Age: A Cinematic Timeline</h1>
             <div class="hero-divider"></div>
-            <p class="hero-description">Explore the pivotal events of the War of the Ring.<br>A curated visual journey through the trilogy's path.</p>
-            <a class="hero-cta" href="#timeline">Explore the Timeline</a>
+            <p class="hero-description">Explore the pivotal events of the War of the Ring.<br>A curated visual journey
+                through the trilogy's path.</p>
+            <a class="hero-cta" href="#fotr-section" onclick="document.querySelector('.fotr-section').scrollIntoView({behavior:'smooth'}); return false;">Explore the Timeline</a>
         </div>
-        <div class="scroll-hint">
-            <span>Scroll</span>
-            <div class="arrow-down"></div>
-        </div>
+
     </header>
-    <main id="timeline"></main>
+
+    <section class="fotr-section">
+    <div class="fotr-left">
+        <p class="fotr-label">Chapter One</p>
+        <h1>The Fellowship<br>of the Ring</h1>
+        <p class="fotr-subtitle">The Journey Begins</p>
+        <p class="fotr-description">
+            In the quiet lands of the Shire, a ring of unimaginable power begins
+            a journey that will decide the fate of all Middle-earth.
+        </p>
+
+        <div class="fotr-rule"></div>
+
+        <div class="fotr-stats">
+            <div class="fotr-stat-row">
+                <span class="fotr-stat-key">Time Period</span>
+                <span class="fotr-stat-value">3018–3019 of the Third Age</span>
+            </div>
+            <div class="fotr-stat-row">
+                <span class="fotr-stat-key">Mission</span>
+                <span class="fotr-stat-value">Destroy the One Ring</span>
+            </div>
+            <div class="fotr-stat-row">
+                <span class="fotr-stat-key">The Fellowship</span>
+                <span class="fotr-stat-value">Frodo • Sam • Aragorn • Gandalf<br>Legolas • Gimli • Boromir<br>Merry • Pippin</span>
+            </div>
+            <div class="fotr-stat-row">
+                <span class="fotr-stat-key">Locations</span>
+                <span class="fotr-stat-value">The Shire • Rivendell • Moria<br>Lothlórien • Amon Hen</span>
+            </div>
+        </div>
+
+        <div class="fotr-rule"></div>
+
+        <a class="fotr-cta" >Follow the Fellowship →</a>
+
+    </div>
+
+    <div class="fotr-right">
+        <div class="fotr-image-wrap">
+            <img src="./images/fotr.png" alt="The Fellowship of the Ring">
+        </div>
+    </div>
+</section>
+
+<main id="timeline"></main>
+
+
+    <script src="js/timeline.js"></script>
     <script src="js/main.js"></script>
 </body>
+
 </html>
