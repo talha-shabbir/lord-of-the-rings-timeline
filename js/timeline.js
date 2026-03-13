@@ -1,209 +1,222 @@
 const events = [
-
     {
         title: "The Battle of the Last Alliance",
-        date: "End of Age",
-        year: 3441, // This is Second Age (S.A.)
+        date: "End of the Second Age",
+        year: "S.A. 3441",
         location: "Slopes of Mount Doom",
         category: "Prologue",
+        film: "fotr",
         characters: ["Sauron", "Isildur", "Elendil"],
-        description: "The original defeat of Sauron. Isildur cuts the Ring from Sauron's hand but refuses to destroy it.",
-        loreNote: "This event ended the Second Age. The Ring then 'betrayed' Isildur in the River Anduin, where it lay lost for 2,500 years."
+        description: "The original defeat of Sauron. Isildur cuts the One Ring from Sauron's hand but refuses to destroy it, claiming it as a weregild for his father's death.",
+        loreNote: "This event ended the Second Age. The Ring then betrayed Isildur in the River Anduin, where it lay lost for 2,500 years — until a hobbit named Déagol found it, and was murdered by his cousin Sméagol for it."
     },
-    
-    // --- PART 1: THE FELLOWSHIP OF THE RING ---
     {
         title: "Bilbo's 111th Birthday",
         date: "September 22",
-        year: 3001,
+        year: "T.A. 3001",
         location: "The Shire",
-        category: "Event",
+        category: "Fellowship",
+        film: "fotr",
         characters: ["Bilbo", "Frodo", "Gandalf"],
-        description: "Bilbo Baggins leaves the Shire, passing the One Ring to his heir, Frodo.",
-        loreNote: "In the movie, the 'Time Jump' after this is brief, but in the books, Frodo lives peacefully in the Shire for 17 more years before his journey begins."
+        description: "Bilbo Baggins throws his famous 'eleventy-one' birthday party, vanishes with a flash, and passes the One Ring to his nephew Frodo before departing for Rivendell.",
+        loreNote: "In the movies the time jump is brief, but in the books Frodo lives quietly in the Shire for 17 more years before the journey begins. Gandalf spent those years hunting down the truth about the Ring."
     },
     {
         title: "Shadow of the Past",
         date: "April 12",
-        year: 3018,
+        year: "T.A. 3018",
         location: "Bag End",
-        category: "Crisis",
+        category: "Fellowship",
+        film: "fotr",
         characters: ["Gandalf", "Frodo"],
-        description: "Gandalf returns to the Shire and confirms the Ring's identity by throwing it into Frodo's fireplace.",
-        loreNote: "The inscription on the Ring is in Black Speech, but written in Elvish script (Tengwar) because Mordor had no script of its own."
+        description: "Gandalf returns to the Shire and confirms the Ring's identity by casting it into Frodo's fireplace — revealing the fiery script of the Black Speech. The shadow of Mordor has reached the Shire.",
+        loreNote: "The inscription reads in Black Speech but is written in Elvish Tengwar script, because Mordor had no writing system of its own."
     },
     {
         title: "At the Sign of the Prancing Pony",
         date: "September 29",
-        year: 3018,
+        year: "T.A. 3018",
         location: "Bree",
-        category: "Meeting",
+        category: "Fellowship",
+        film: "fotr",
         characters: ["Frodo", "Strider", "Sam", "Merry", "Pippin"],
-        description: "The Hobbits meet a mysterious Ranger named Strider after Frodo accidentally puts on the Ring in the common room.",
-        loreNote: "Butterbur, the innkeeper, was supposed to send a letter from Gandalf to Frodo months earlier but forgot."
+        description: "The hobbits arrive in Bree and meet the mysterious Ranger called Strider. Frodo accidentally puts on the Ring in the common room, vanishing before a crowd of strangers.",
+        loreNote: "Butterbur the innkeeper had been holding a letter from Gandalf for Frodo for months — and forgot to send it. That letter contained critical warnings about the Nazgûl."
     },
     {
         title: "Flight to the Ford",
         date: "October 20",
-        year: 3018,
+        year: "T.A. 3018",
         location: "Ford of Bruinen",
-        category: "Crisis",
+        category: "Fellowship",
+        film: "fotr",
         characters: ["Arwen", "Frodo", "The Nazgûl"],
-        description: "Arwen defies the Nine Riders to carry a wounded Frodo across the river into the protection of Rivendell.",
-        loreNote: "In the books, it was an Elf-lord named Glorfindel who rescued Frodo. The movies gave this role to Arwen to strengthen her character's introduction."
+        description: "A wounded Frodo, stabbed by the Witch-king's Morgul blade, is carried to the Ford of Bruinen by Arwen, who defies all Nine Riders and summons the river against them.",
+        loreNote: "In the books it was the Elf-lord Glorfindel who rescued Frodo — a warrior who had once slain a Balrog in the First Age. The movies gave the role to Arwen to deepen her presence."
     },
     {
         title: "The Council of Elrond",
         date: "October 25",
-        year: 3018,
+        year: "T.A. 3018",
         location: "Rivendell",
-        category: "Meeting",
+        category: "Fellowship",
+        film: "fotr",
         characters: ["Frodo", "Gandalf", "Elrond", "Aragorn", "Boromir", "Legolas", "Gimli"],
-        description: "Representatives of the Free Peoples gather to decide the fate of the One Ring.",
-        loreNote: "In the books, the Council lasted all day. Glóin (Gimli's father) was there and told the story of how Balin was lost in Moria."
+        description: "Representatives of Elves, Men, Dwarves and Hobbits gather at Rivendell to decide the fate of the One Ring. The Fellowship of Nine is formed.",
+        loreNote: "The Council lasted the entire day. Glóin — Gimli's father — was present and recounted how Sauron's messengers had come to the Dwarves seeking the Ring."
     },
     {
         title: "The Fellowship Departs",
         date: "December 25",
-        year: 3018,
+        year: "T.A. 3018",
         location: "Rivendell",
-        category: "Journey",
+        category: "Fellowship",
+        film: "fotr",
         characters: ["The Nine Walkers"],
-        description: "The Nine Walkers set out to counter the Nine Riders (Nazgûl).",
-        loreNote: "The Fellowship left at dusk. Elrond refused to let the members take any oaths, saying their hearts must be their only guide."
+        description: "On midwinter's night the Nine Walkers set out from Rivendell — nine companions to counter the nine Nazgûl. The Quest of the Ring has truly begun.",
+        loreNote: "Elrond deliberately refused to bind the Company with oaths or commands. He said their only guide must be their own hearts — because the road ahead was too uncertain for promises."
     },
     {
         title: "The Fall of Gandalf",
         date: "January 15",
-        year: 3019,
+        year: "T.A. 3019",
         location: "Bridge of Khazad-dûm",
-        category: "Battle",
+        category: "Fellowship",
+        film: "fotr",
         characters: ["Gandalf", "The Balrog"],
-        description: "Gandalf falls into the abyss while defending the Fellowship from a Balrog.",
-        loreNote: "Gandalf and the Balrog actually fought for 10 days, falling to the bottom of the world and climbing back up to the peak of the mountain."
+        description: "Deep in the mines of Moria, Gandalf stands alone on the Bridge of Khazad-dûm and faces the ancient Balrog. He breaks the bridge — and falls into the abyss below.",
+        loreNote: "The fall was not the end. Gandalf and the Balrog fought for ten days — plunging to the roots of the earth, battling through subterranean lakes, before emerging at the peak of Zirakzigil."
     },
     {
         title: "The Farewell to Lórien",
         date: "February 16",
-        year: 3019,
+        year: "T.A. 3019",
         location: "Lothlórien",
-        category: "Journey",
+        category: "Fellowship",
+        film: "fotr",
         characters: ["Galadriel", "Celeborn", "The Fellowship"],
-        description: "Galadriel gives the members gifts, including the Phial of Galadriel and elven cloaks.",
-        loreNote: "Gimli asking for a single strand of Galadriel's hair is a huge deal; Fëanor (the greatest Elf ever) asked three times and was always denied."
+        description: "After weeks of rest in the golden wood, the Fellowship departs by boat. Galadriel bestows gifts upon each member — rope, lembas, cloaks, and the Phial of Galadriel.",
+        loreNote: "Gimli asked Galadriel for a single strand of her hair. Fëanor, the greatest Elf-smith who ever lived, had asked the same thing three times and was refused every time."
     },
     {
         title: "The Breaking of the Fellowship",
         date: "February 26",
-        year: 3019,
+        year: "T.A. 3019",
         location: "Amon Hen",
-        category: "Crisis",
+        category: "Fellowship",
+        film: "fotr",
         characters: ["Aragorn", "Boromir", "Frodo", "Sam"],
-        description: "Boromir dies defending Merry and Pippin; Frodo and Sam leave for Mordor alone.",
-        loreNote: "This happened at the 'Seat of Seeing' on Amon Hen, an ancient Gondorian hilltop where one could see for hundreds of miles."
+        description: "Boromir, broken by the Ring's power, attempts to take it from Frodo. He dies defending Merry and Pippin. Frodo and Sam slip away alone toward Mordor.",
+        loreNote: "Amon Hen was the 'Hill of Sight' — an ancient watchtower of Gondor where one could see across hundreds of miles. It was here that Frodo briefly saw the Eye of Sauron directly."
     },
-
-    // --- PART 2: THE TWO TOWERS ---
     {
-        title: "The Entmoot Begins",
+        title: "The Entmoot",
         date: "February 30",
-        year: 3019,
+        year: "T.A. 3019",
         location: "Fangorn Forest",
-        category: "Meeting",
+        category: "Two Towers",
+        film: "ttt",
         characters: ["Treebeard", "Merry", "Pippin"],
-        description: "The Ents gather to decide whether to go to war against Saruman.",
-        loreNote: "Ents speak so slowly that it took them three days just to say 'Hello' and agree that they were not Orcs."
+        description: "The Ents gather in their ancient council to debate whether the destruction of Fangorn by Saruman's machines is their war to fight. After three days of deliberation, they march.",
+        loreNote: "Ents speak so slowly and carefully that the three-day Entmoot was considered hasty by their standards. They were debating whether to commit their entire ancient race to a war from which there might be no return."
     },
     {
         title: "The Resurrection of Gandalf",
         date: "March 1",
-        year: 3019,
+        year: "T.A. 3019",
         location: "Fangorn Forest",
-        category: "Event",
+        category: "Two Towers",
+        film: "ttt",
         characters: ["Gandalf the White", "Aragorn", "Legolas", "Gimli"],
-        description: "Gandalf returns from death as Gandalf the White to replace Saruman.",
-        loreNote: "Gandalf was sent back by Eru (the God of Middle-earth) because his task was not yet finished."
+        description: "Aragorn, Legolas and Gimli encounter a robed figure in Fangorn they take for Saruman — until he turns and reveals himself as Gandalf, returned from death, now clothed in white.",
+        loreNote: "Gandalf was sent back by Eru Ilúvatar — the supreme deity of Middle-earth — because his task was unfinished. He returned with greater power and clearer purpose, having shed the grey."
     },
     {
         title: "The Battle of Helm's Deep",
         date: "March 3",
-        year: 3019,
+        year: "T.A. 3019",
         location: "Rohan",
-        category: "Battle",
-        characters: ["Theoden", "Aragorn", "Gimli", "Legolas", "Eomer"],
-        description: "The Rohirrim make a final stand against 10,000 Uruk-hai.",
-        loreNote: "In the books, the Elves did not fight at Helm's Deep. It was purely a victory for the Men of Rohan (and the trees!)."
+        category: "Two Towers",
+        film: "ttt",
+        characters: ["Théoden", "Aragorn", "Gimli", "Legolas", "Éomer"],
+        description: "Ten thousand Uruk-hai lay siege to the ancient fortress of Hornburg. In the darkest hour before dawn, Gandalf arrives with Éomer and the tide of battle turns.",
+        loreNote: "In Tolkien's original text no Elves fought at Helm's Deep — it was entirely a victory of Men. The film's addition of an Elvish host was a departure that divided fans of the books."
     },
     {
         title: "The Destruction of Isengard",
         date: "March 3",
-        year: 3019,
+        year: "T.A. 3019",
         location: "Isengard",
-        category: "Battle",
+        category: "Two Towers",
+        film: "ttt",
         characters: ["Treebeard", "Merry", "Pippin"],
-        description: "The Ents break the dam and flood Isengard, trapping Saruman in his tower.",
-        loreNote: "The Ents were motivated by the 'clearcutting' of their forest by Saruman’s machines."
+        description: "While the Battle of Helm's Deep rages, the Ents break the dam above Isengard and drown Saruman's great industrial fortress, trapping the wizard in his tower of Orthanc.",
+        loreNote: "The Ents' fury was driven by the sight of their ancient forest clear-cut by Saruman's machines to fuel the furnaces of Isengard. It was an act of grief as much as war."
     },
-
-    // --- PART 3: THE RETURN OF THE KING ---
     {
         title: "The Lighting of the Beacons",
         date: "March 8",
-        year: 3019,
+        year: "T.A. 3019",
         location: "Gondor",
-        category: "Event",
+        category: "Return",
+        film: "rotk",
         characters: ["Pippin", "Gandalf"],
-        description: "The beacons are lit to signal that Gondor is under attack and needs Rohan’s aid.",
-        loreNote: "There are seven beacons between Minas Tirith and Rohan, kept ready at all times by mountain-dwelling guards."
+        description: "Pippin secretly lights the first beacon of Gondor — the signal chain that calls Rohan to war. One by one the mountain fires answer, carrying the call across hundreds of miles.",
+        loreNote: "Seven beacons stretch from Minas Tirith to the border of Rohan, each tended by dedicated guards for generations. In the books it was Denethor who lit them — but only after much reluctant delay."
     },
     {
         title: "The Paths of the Dead",
         date: "March 8",
-        year: 3019,
+        year: "T.A. 3019",
         location: "Dimholt",
-        category: "Journey",
+        category: "Return",
+        film: "rotk",
         characters: ["Aragorn", "Legolas", "Gimli"],
-        description: "Aragorn summons the King of the Dead to fulfill his ancient oath.",
-        loreNote: "The Dead had been cursed by Isildur for 3,000 years because they broke their promise to fight Sauron the first time."
+        description: "Aragorn enters the Haunted Mountain and summons the Dead Men of Dunharrow, compelling them to honor the oath their ancestors broke three thousand years before.",
+        loreNote: "The Dead had been cursed by Isildur himself after they pledged to fight Sauron and then betrayed their oath. They had lingered in torment for three millennia, unable to pass on."
     },
     {
         title: "The Battle of Pelennor Fields",
         date: "March 15",
-        year: 3019,
+        year: "T.A. 3019",
         location: "Minas Tirith",
-        category: "Battle",
-        characters: ["Eowyn", "Theoden", "Witch-king", "Aragorn"],
-        description: "The greatest battle of the Third Age. The Witch-king is defeated by Éowyn.",
-        loreNote: "On this same day, Denethor (The Steward) dies, and the Battle under the Trees happens in the North."
+        category: "Return",
+        film: "rotk",
+        characters: ["Éowyn", "Théoden", "The Witch-king", "Aragorn"],
+        description: "The greatest battle of the Third Age. The Rohirrim charge the vast armies of Mordor. Théoden falls. Éowyn and Merry slay the Witch-king of Angmar, fulfilling an ancient prophecy.",
+        loreNote: "The prophecy said no man could kill the Witch-king. Éowyn was a woman, and Merry's blade was an ancient Barrow-blade forged specifically to wound the Lord of the Nazgûl. Both were needed."
     },
     {
         title: "The Battle of the Black Gate",
         date: "March 25",
-        year: 3019,
+        year: "T.A. 3019",
         location: "Morannon",
-        category: "Battle",
+        category: "Return",
+        film: "rotk",
         characters: ["Aragorn", "Gandalf", "Mouth of Sauron"],
-        description: "The armies of the West march on the Black Gate to distract Sauron from Frodo.",
-        loreNote: "Aragorn's army was only 7,000 men facing over 60,000 Orcs. It was a suicide mission."
+        description: "Seven thousand soldiers of the West march to the Black Gate of Mordor — not to win, but to draw Sauron's eye from Frodo. A desperate gamble at the end of all hope.",
+        loreNote: "Aragorn's host faced over sixty thousand Orcs. Every soldier knew they were likely marching to their deaths. It was not a battle plan — it was a sacrifice to buy Frodo one last chance."
     },
     {
-        title: "The Destruction of the Ring",
+        title: "The Destruction of the One Ring",
         date: "March 25",
-        year: 3019,
-        location: "Mount Doom",
-        category: "Crisis",
+        year: "T.A. 3019",
+        location: "Mount Doom, Mordor",
+        category: "Return",
+        film: "rotk",
         characters: ["Frodo", "Sam", "Gollum"],
-        description: "Gollum falls into the fire with the Ring, and Sauron is finally defeated.",
-        loreNote: "With the destruction of the Ring, the three Elven Rings (held by Elrond, Galadriel, and Gandalf) also lost their power."
+        description: "At the Crack of Doom, Frodo claims the Ring for himself — but Gollum bites off his finger and falls into the fire. The Ring is unmade. Sauron is destroyed. The Age ends.",
+        loreNote: "Frodo could not destroy the Ring by his own will — its power was too great. Tolkien wrote that it was ultimately Bilbo's pity for Gollum, long ago in a dark tunnel, that saved the world."
     },
     {
         title: "The Coronation of King Elessar",
         date: "May 1",
-        year: 3019,
+        year: "T.A. 3019",
         location: "Minas Tirith",
-        category: "Event",
+        category: "Return",
+        film: "rotk",
         characters: ["Aragorn", "Arwen", "Gandalf", "The Hobbits"],
-        description: "Aragorn is crowned King of the Reunited Kingdom of Arnor and Gondor.",
-        loreNote: "This event effectively marks the end of the Third Age and the beginning of the Fourth Age (The Age of Men)."
+        description: "Aragorn son of Arathorn is crowned King Elessar of the Reunited Kingdom of Arnor and Gondor. Arwen Undómiel comes as his queen. A new Age begins.",
+        loreNote: "This moment ended the Third Age and began the Fourth — the Age of Men. The Elven Rings lost their power, and the long fading of the Elves from Middle-earth had truly begun."
     }
 ];
