@@ -14,80 +14,278 @@
 </head>
 
 <body>
+
     <nav class="main-nav">
-        <div class="nav-brand">The Third Age of Middle Earth</div>
+        <div class="nav-brand"
+            onclick="document.querySelector('.hero').scrollIntoView({behavior:'smooth'}); return false;"
+            style="cursor: pointer;">The Third Age of Middle Earth</div>
         <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="https://github.com/talha-shabbir" target="_blank">GitHub</a></li>
+            <li><a href="#"
+                    onclick="document.querySelector('.chapter-section.fotr').scrollIntoView({behavior:'smooth'}); return false;">Fellowship</a>
+            </li>
+            <li><a href="#"
+                    onclick="document.querySelector('.chapter-section.ttt').scrollIntoView({behavior:'smooth'}); return false;">Two
+                    Towers</a></li>
+            <li><a href="#"
+                    onclick="document.querySelector('.chapter-section.rotk').scrollIntoView({behavior:'smooth'}); return false;">Return
+                    of the King</a></li>
+            <li><a href="#about"
+                    onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'}); return false;">About</a>
+            </li>
         </ul>
     </nav>
+
     <header class="hero">
         <div class="hero-bg-image"></div>
         <div class="hero-overlay"></div>
         <div class="hero-content">
             <div class="hero-logo-wrap">
-                <img src="./images/logo.jpg" id="logo-source" style="display: none;" alt="Lord of the Rings Logo">
+                <img src="./images/logo.jpg" id="logo-source" style="display:none;" alt="Lord of the Rings Logo">
                 <canvas id="logo-canvas" aria-hidden="true"></canvas>
             </div>
-
-            <h1>The Third Age: A Cinematic Timeline</h1>
+            <h1>The Third Age: A Visual Chronicle</h1>
             <div class="hero-divider"></div>
-            <p class="hero-description">Explore the pivotal events of the War of the Ring.<br>A curated visual journey
-                through the trilogy's path.</p>
-            <a class="hero-cta" href="#fotr-section" onclick="document.querySelector('.fotr-section').scrollIntoView({behavior:'smooth'}); return false;">Explore the Timeline</a>
+            <p class="hero-description">
+                A deep dive into the pivotal events of the War of the Ring.
+                <br>Film by film. Moment by moment. Lore and all.
+            </p>
+            <a class="hero-cta" href="#fotr-section">Explore the Timeline</a>
         </div>
-
     </header>
 
-    <section class="fotr-section">
-    <div class="fotr-left">
-        <p class="fotr-label">Chapter One</p>
-        <h1>The Fellowship<br>of the Ring</h1>
-        <p class="fotr-subtitle">The Journey Begins</p>
-        <p class="fotr-description">
-            In the quiet lands of the Shire, a ring of unimaginable power begins
-            a journey that will decide the fate of all Middle-earth.
-        </p>
-
-        <div class="fotr-rule"></div>
-
-        <div class="fotr-stats">
-            <div class="fotr-stat-row">
-                <span class="fotr-stat-key">Time Period</span>
-                <span class="fotr-stat-value">3018–3019 of the Third Age</span>
-            </div>
-            <div class="fotr-stat-row">
-                <span class="fotr-stat-key">Mission</span>
-                <span class="fotr-stat-value">Destroy the One Ring</span>
-            </div>
-            <div class="fotr-stat-row">
-                <span class="fotr-stat-key">The Fellowship</span>
-                <span class="fotr-stat-value">Frodo • Sam • Aragorn • Gandalf<br>Legolas • Gimli • Boromir<br>Merry • Pippin</span>
-            </div>
-            <div class="fotr-stat-row">
-                <span class="fotr-stat-key">Locations</span>
-                <span class="fotr-stat-value">The Shire • Rivendell • Moria<br>Lothlórien • Amon Hen</span>
+    <section class="prologue-section">
+        <div class="prologue-inner">
+            <p class="prologue-label">Before the Fellowship</p>
+            <h2 class="prologue-title">The Last Alliance</h2>
+            <div class="prologue-divider"></div>
+            <p class="prologue-text">At the end of the Second Age, the armies of Elves and Men marched on Mordor in the
+                last great alliance of the free peoples. Elendil and Gil-galad were slain. Isildur cut the One Ring from
+                Sauron's hand — and refused to destroy it. The Ring passed into shadow, and the long defeat of the Third
+                Age began.</p>
+            <div class="prologue-lore">
+                <span class="prologue-lore-label">Lore Note</span>
+                This ended the Second Age. The Ring lay lost in the River Anduin for 2,500 years — until Déagol found
+                it, and was murdered by his cousin Sméagol for it. That hobbit became Gollum.
             </div>
         </div>
+    </section>
 
-        <div class="fotr-rule"></div>
-
-        <a class="fotr-cta" >Follow the Fellowship →</a>
-
-    </div>
-
-    <div class="fotr-right">
-        <div class="fotr-image-wrap">
-            <img src="./images/fotr.png" alt="The Fellowship of the Ring">
+    <!-- Fellowship of the Ring -->
+    <section id="fotr-section" class="chapter-section fotr">
+        <div class="chapter-left">
+            <p class="chapter-label">Chapter One</p>
+            <h1>The Fellowship<br>of the Ring</h1>
+            <div class="chapter-divider"></div>
+            <p class="chapter-subtitle">The Journey Begins</p>
+            <p class="chapter-description">
+                In the quiet lands of the Shire, a ring of unimaginable power begins
+                a journey that will decide the fate of all Middle-earth.
+            </p>
+            <div class="chapter-rule"></div>
+            <div class="chapter-stats">
+                <div class="stat-row">
+                    <span class="stat-key">Time Period</span>
+                    <span class="stat-value">3018–3019 of the Third Age</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-key">Mission</span>
+                    <span class="stat-value">Destroy the One Ring</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-key">The Fellowship</span>
+                    <span class="stat-value">Frodo · Sam · Aragorn · Gandalf<br>Legolas · Gimli · Boromir<br>Merry ·
+                        Pippin</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-key">Locations</span>
+                    <span class="stat-value">The Shire · Rivendell · Moria<br>Lothlórien · Amon Hen</span>
+                </div>
+            </div>
+            <div class="chapter-rule"></div>
+            <a class="chapter-cta" href="#events-fotr">Follow the Fellowship →</a>
         </div>
-    </div>
-</section>
+        <div class="chapter-right">
+            <div class="chapter-image-wrap">
+                <img src="./images/fotr.png" alt="The Fellowship of the Ring">
+            </div>
+        </div>
+    </section>
 
-<main id="timeline"></main>
+    <section id="events-fotr" class="events-section events-fotr">
+        <div class="events-header">
+            <p class="events-header-label">The Fellowship of the Ring</p>
+            <h2 class="events-header-title">Chronicle of the Fellowship</h2>
+            <div class="events-header-divider"></div>
+        </div>
+        <div class="events-stage">
+            <div class="events-track" id="trackFotr"></div>
+        </div>
+        <div class="events-footer">
+            <button class="events-nav-btn" id="prevFotr" disabled>← Prev</button>
+            <span class="events-counter" id="counterFotr">1 / 1</span>
+            <button class="events-nav-btn" id="nextFotr">Next →</button>
+        </div>
+    </section>
 
+    <!-- The Two Towers -->
+    <section class="chapter-section ttt reverse">
+        <div class="chapter-image-wrap">
+            <img src="./images/ttr.jpg" alt="The Two Towers">
+        </div>
+        <div class="chapter-right">
+            <p class="chapter-label">Chapter Two</p>
+            <h1>The Two Towers</h1>
+            <div class="chapter-divider"></div>
+            <p class="chapter-description">
+                The Fellowship is broken. Three hunters pursue across the plains of Rohan.
+                A king lost to shadow. A fortress on the edge of ruin.
+                And in the darkness, two hobbits follow a treacherous guide into Mordor.
+            </p>
+            <div class="chapter-rule"></div>
+            <div class="chapter-stats">
+                <div class="stat-row">
+                    <span class="stat-key">Time Period</span>
+                    <span class="stat-value">February–March, T.A. 3019</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-key">The Conflict</span>
+                    <span class="stat-value">Rohan vs. Isengard · Gondor vs. Mordor</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-key">Key Figures</span>
+                    <span class="stat-value">Aragorn · Théoden · Éowyn · Faramir<br>Gollum · Treebeard · Saruman</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-key">Locations</span>
+                    <span class="stat-value">Fangorn · Rohan · Helm's Deep<br>Isengard · Osgiliath · Emyn Muil</span>
+                </div>
+            </div>
+            <div class="chapter-rule"></div>
+            <a class="chapter-cta" href="#events-ttt">Ride to War →</a>
+        </div>
+    </section>
+
+    <section id="events-ttt" class="events-section events-ttt">
+        <div class="events-header">
+            <p class="events-header-label">The Two Towers</p>
+            <h2 class="events-header-title">Chronicle of the Two Towers</h2>
+            <div class="events-header-divider"></div>
+        </div>
+        <div class="events-stage">
+            <div class="events-track" id="trackTtt"></div>
+        </div>
+        <div class="events-footer">
+            <button class="events-nav-btn" id="prevTtt" disabled>← Prev</button>
+            <span class="events-counter" id="counterTtt">1 / 1</span>
+            <button class="events-nav-btn" id="nextTtt">Next →</button>
+        </div>
+    </section>
+
+    <!-- Return of the King -->
+    <section class="chapter-section rotk">
+        <div class="chapter-left">
+            <p class="chapter-label">Chapter Three</p>
+            <h1>The Return<br>of the King</h1>
+            <div class="chapter-divider"></div>
+            <p class="chapter-description">
+                The age of Men hangs by a thread. A king must claim his crown.
+                Armies gather before the gates of Minas Tirith.
+                And far away, a hobbit carries his burden to the end of all things.
+                The final reckoning of the Third Age has come.
+            </p>
+            <div class="chapter-rule"></div>
+            <div class="chapter-stats">
+                <div class="stat-row">
+                    <span class="stat-key">Time Period</span>
+                    <span class="stat-value">March–May, T.A. 3019</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-key">The Stakes</span>
+                    <span class="stat-value">The fate of all Free Peoples of Middle-earth</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-key">Key Figures</span>
+                    <span class="stat-value">Frodo · Sam · Aragorn · Gandalf<br>Éowyn · Denethor · Gollum ·
+                        Sauron</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-key">Locations</span>
+                    <span class="stat-value">Minas Tirith · Pelennor Fields<br>Paths of the Dead · Mount Doom</span>
+                </div>
+            </div>
+            <div class="chapter-rule"></div>
+            <a class="chapter-cta" href="#events-rotk">The Final Journey →</a>
+        </div>
+        <div class="chapter-right">
+            <div class="chapter-image-wrap">
+                <img src="./images/rotk.avif" alt="The Return of the King">
+            </div>
+        </div>
+    </section>
+
+    <section id="events-rotk" class="events-section events-rotk">
+        <div class="events-header">
+            <p class="events-header-label">The Return of the King</p>
+            <h2 class="events-header-title">Chronicle of the Return</h2>
+            <div class="events-header-divider"></div>
+        </div>
+        <div class="events-stage">
+            <div class="events-track" id="trackRotk"></div>
+        </div>
+        <div class="events-footer">
+            <button class="events-nav-btn" id="prevRotk" disabled>← Prev</button>
+            <span class="events-counter" id="counterRotk">1 / 1</span>
+            <button class="events-nav-btn" id="nextRotk">Next →</button>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-inner">
+            <p class="about-label">About This Project</p>
+            <h2 class="about-title">A World That Never Left</h2>
+            <div class="about-divider"></div>
+
+            <div class="about-body">
+                <p>I first stepped into Middle-earth as a child — and I never really left. The Lord of the Rings was not
+                    just a story I watched. It was the first time a world felt so vast, so real, so meticulously alive
+                    that I needed to understand every corner of it. The maps. The languages. The ages of history that
+                    existed long before the first scene even began.</p>
+                <p>For me it has always been the films. Peter Jackson did not simply adapt a story — he made a world
+                    visible. The landscapes, the architecture, the costumes, the languages spoken aloud for the first
+                    time. Every frame of the trilogy feels like a window into somewhere that genuinely exists, just
+                    beyond reach.</p>
+                <p>This project is my tribute to that world. A visual chronicle of the War of the Ring — the events, the
+                    lore, the details that live between the frames. Built out of obsession. Built out of love.</p>
+            </div>
+
+            <blockquote class="about-quote">
+                <span class="about-quote-mark">"</span>
+                Even the smallest person can change the course of the future.
+                <span class="about-quote-attribution">— Galadriel, The Fellowship of the Ring</span>
+            </blockquote>
+
+            <div class="about-meta">
+                <div class="about-meta-item">
+                    <span class="about-meta-num">20</span>
+                    <span class="about-meta-label">Events Chronicled</span>
+                </div>
+                <div class="about-meta-divider"></div>
+                <div class="about-meta-item">
+                    <span class="about-meta-num">3</span>
+                    <span class="about-meta-label">Films of the Trilogy</span>
+                </div>
+                <div class="about-meta-divider"></div>
+                <div class="about-meta-item">
+                    <span class="about-meta-num">∞</span>
+                    <span class="about-meta-label">Hours of Obsession</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <script src="js/timeline.js"></script>
     <script src="js/main.js"></script>
+
 </body>
 
 </html>
