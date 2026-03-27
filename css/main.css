@@ -887,68 +887,35 @@ body {
     to   { opacity: 1; }
 }
 
-/* ── Responsive ──────────────────────────────── */
+/* ── Nav hover ───────────────────────────────── */
 
-@media (max-width: 960px) {
-
-    .chapter-section,
-    .chapter-section.ttt,
-    .chapter-section.rotk {
-        flex-direction: column;
-        padding: 80px 40px;
-        min-height: auto;
-        gap: 50px;
-    }
-
-    .chapter-left,
-    .chapter-right,
-    .ttt .chapter-right,
-    .rotk .chapter-left {
-        max-width: 100%;
-    }
-
-    .chapter-section h1 {
-        font-size: 26px;
-    }
-
-    .chapter-image-wrap,
-    .fotr .chapter-right,
-    .ttt .chapter-image-wrap,
-    .rotk .chapter-image-wrap {
-        width: 100%;
-        padding: 0;
-    }
-
-    .stat-row {
-        grid-template-columns: 120px 1fr;
-    }
-
-    .events-stage {
-        max-width: 100%;
-        padding: 0 20px;
-    }
-
-    .event-card {
-        width: calc(100vw - 40px);
-        grid-template-columns: 1fr;
-    }
-
-    .card-left {
-        padding: 36px 28px;
-        border-right: none;
-        border-bottom: 1px solid rgba(139, 100, 30, 0.2);
-    }
-
-    .card-right {
-        padding: 36px 28px;
-    }
+.nav-links a {
+    transition: color 0.3s;
 }
 
-@media (max-width: 600px) {
-    .hero h1 {
-        font-size: 24px;
-    }
+.nav-links a:hover {
+    color: #c9a84c;
 }
+
+/* ── Hero CTA fix ────────────────────────────── */
+
+.hero-cta {
+    border-width: 1px;
+    font-weight: 400;
+}
+
+/* ── Events stage fade — per section bg ─────── */
+
+.events-fotr .events-stage::before { background: linear-gradient(to right, #060d06, transparent); }
+.events-fotr .events-stage::after  { background: linear-gradient(to left,  #060d06, transparent); }
+
+.events-ttt .events-stage::before  { background: linear-gradient(to right, #0b0900, transparent); }
+.events-ttt .events-stage::after   { background: linear-gradient(to left,  #0b0900, transparent); }
+
+.events-rotk .events-stage::before { background: linear-gradient(to right, #0a0606, transparent); }
+.events-rotk .events-stage::after  { background: linear-gradient(to left,  #0a0606, transparent); }
+
+/* ── About Section ───────────────────────────── */
 
 .about-section {
     width: 100%;
@@ -1077,7 +1044,6 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 0;
     padding-top: 48px;
     border-top: 1px solid rgba(201, 168, 76, 0.12);
 }
@@ -1112,24 +1078,7 @@ body {
     flex-shrink: 0;
 }
 
-@media (max-width: 600px) {
-    .about-title {
-        font-size: 26px;
-    }
-
-    .about-quote {
-        padding: 28px 24px;
-        font-size: 15px;
-    }
-
-    .about-meta-item {
-        padding: 0 30px;
-    }
-
-    .about-meta-num {
-        font-size: 32px;
-    }
-}
+/* ── Prologue Section ────────────────────────── */
 
 .prologue-section {
     width: 100%;
@@ -1223,4 +1172,247 @@ body {
     text-transform: uppercase;
     color: #7a8aa0;
     margin-bottom: 10px;
+}
+
+/* ── Responsive ──────────────────────────────── */
+
+@media (max-width: 960px) {
+
+    /* Nav */
+    .main-nav {
+        padding: 16px 24px;
+    }
+
+    .main-nav.scrolled {
+        padding: 10px 24px;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    /* Chapter sections */
+    .chapter-section,
+    .chapter-section.fotr,
+    .chapter-section.ttt,
+    .chapter-section.rotk {
+        flex-direction: column;
+        height: auto;
+        min-height: auto;
+        padding: 80px 40px;
+        gap: 50px;
+        align-items: flex-start;
+        justify-content: flex-start;
+    }
+
+    .chapter-left,
+    .chapter-right,
+    .ttt .chapter-right,
+    .rotk .chapter-left {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .fotr .chapter-left {
+        padding: 0;
+        flex: none;
+    }
+
+    .chapter-section h1 {
+        font-size: 26px !important;
+    }
+
+    .chapter-image-wrap,
+    .fotr .chapter-right,
+    .ttt .chapter-image-wrap,
+    .rotk .chapter-image-wrap {
+        width: 100%;
+        padding: 0;
+    }
+
+    .stat-row {
+        grid-template-columns: 120px 1fr;
+    }
+
+    /* Ghost numerals — hide on mobile, they cause overflow */
+    .chapter-section.fotr::after,
+    .chapter-section.ttt::after,
+    .chapter-section.rotk::after {
+        display: none;
+    }
+
+    /* Events */
+    .events-section {
+        padding: 60px 0 40px;
+    }
+
+    .events-stage {
+        max-width: 100%;
+        padding: 0 20px;
+    }
+
+    .events-fotr .events-stage::before,
+    .events-ttt .events-stage::before,
+    .events-rotk .events-stage::before,
+    .events-fotr .events-stage::after,
+    .events-ttt .events-stage::after,
+    .events-rotk .events-stage::after {
+        display: none;
+    }
+
+    .event-card {
+        width: calc(100vw - 40px);
+        grid-template-columns: 1fr;
+    }
+
+    .card-left {
+        padding: 36px 28px;
+        border-right: none;
+        border-bottom: 1px solid rgba(139, 100, 30, 0.2);
+    }
+
+    .card-right {
+        padding: 36px 28px;
+    }
+
+    /* Prologue */
+    .prologue-section {
+        padding: 80px 30px;
+    }
+
+    .prologue-section::after {
+        display: none;
+    }
+
+    .prologue-title {
+        font-size: 24px;
+    }
+
+    /* About */
+    .about-section {
+        padding: 80px 30px;
+    }
+
+    .about-title {
+        font-size: 28px;
+    }
+
+    .about-meta-item {
+        padding: 0 30px;
+    }
+
+    .about-section::after {
+        font-size: 120px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    /* Hero */
+    .hero h1 {
+        font-size: 22px;
+    }
+
+    #logo-canvas {
+        width: 260px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    /* Nav — hide text labels, keep brand */
+    .nav-links a {
+        font-size: 10px;
+        letter-spacing: 0.5px;
+    }
+
+    /* Chapter */
+    .chapter-section,
+    .chapter-section.fotr,
+    .chapter-section.ttt,
+    .chapter-section.rotk {
+        padding: 60px 24px;
+        gap: 36px;
+    }
+
+    .stat-row {
+        grid-template-columns: 100px 1fr;
+        gap: 10px;
+    }
+
+    .stat-key,
+    .stat-value {
+        font-size: 11px;
+    }
+
+    .chapter-cta {
+        padding: 11px 24px;
+        font-size: 10px;
+    }
+
+    /* Cards */
+    .card-left,
+    .card-right {
+        padding: 28px 20px;
+    }
+
+    .card-title {
+        font-size: 17px;
+    }
+
+    .events-footer {
+        gap: 16px;
+    }
+
+    .events-nav-btn {
+        padding: 10px 18px;
+        font-size: 10px;
+    }
+
+    /* Prologue */
+    .prologue-section {
+        padding: 60px 24px;
+    }
+
+    .prologue-title {
+        font-size: 22px;
+    }
+
+    /* About */
+    .about-section {
+        padding: 60px 24px;
+    }
+
+    .about-title {
+        font-size: 24px;
+    }
+
+    .about-quote {
+        padding: 28px 24px;
+        font-size: 14px;
+    }
+
+    .about-meta {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .about-meta-divider {
+        width: 40px;
+        height: 1px;
+    }
+
+    .about-meta-item {
+        padding: 0;
+    }
+
+    .about-meta-num {
+        font-size: 32px;
+    }
 }
