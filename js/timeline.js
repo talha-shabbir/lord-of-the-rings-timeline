@@ -376,17 +376,23 @@ function buildFilmCards(film) {
 
 function initFilm(film) {
     const filmId = film.charAt(0).toUpperCase() + film.slice(1);
-    const track = document.getElementById(`track${filmId}`);
+    const track   = document.getElementById(`track${filmId}`);
     const prevBtn = document.getElementById(`prev${filmId}`);
     const nextBtn = document.getElementById(`next${filmId}`);
     const counter = document.getElementById(`counter${filmId}`);
     const filmEvents = events.filter(e => e.film === film);
     const total = filmEvents.length;
-    const cardWidth = 900;
     let current = 0;
+
+    function getCardWidth() {
+        const firstCard = track.querySelector('.event-card');
+        if (!firstCard) return 900;
+        return firstCard.getBoundingClientRect().width;
+    }
 
     function go(n) {
         current = Math.max(0, Math.min(total - 1, n));
+        const cardWidth = getCardWidth();
         track.style.transform = `translateX(-${current * cardWidth}px)`;
         counter.textContent = `${current + 1} / ${total}`;
         prevBtn.disabled = current === 0;
@@ -396,12 +402,15 @@ function initFilm(film) {
     prevBtn.addEventListener('click', () => go(current - 1));
     nextBtn.addEventListener('click', () => go(current + 1));
 
+    // Recalculate on resize so rotation/zoom changes are handled
+    window.addEventListener('resize', () => go(current));
+
     document.addEventListener('keydown', (e) => {
         const section = document.getElementById(`events-${film}`);
         const rect = section.getBoundingClientRect();
         if (rect.top < window.innerHeight && rect.bottom > 0) {
             if (e.key === 'ArrowRight') go(current + 1);
-            if (e.key === 'ArrowLeft') go(current - 1);
+            if (e.key === 'ArrowLeft')  go(current - 1);
         }
     });
 
