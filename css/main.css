@@ -287,16 +287,16 @@ body {
 .ttt .chapter-label  { color: #c9a84c; }
 .rotk .chapter-label { color: #b04030; }
 
-.chapter-section h1 {
+.chapter-section h2 {
     font-family: 'Cinzel Decorative', serif;
     line-height: 1.35;
     letter-spacing: 2px;
     margin-bottom: 8px;
 }
 
-.fotr h1  { font-size: 26px; color: #d4f0d4; }
-.ttt h1   { font-size: 32px; color: #f0e0b0; }
-.rotk h1  { font-size: 32px; color: #f0d0c0; }
+.fotr h2  { font-size: 26px; color: #d4f0d4; }
+.ttt h2   { font-size: 32px; color: #f0e0b0; }
+.rotk h2  { font-size: 32px; color: #f0d0c0; }
 
 .chapter-subtitle {
     font-family: 'Cinzel', serif;
@@ -1238,7 +1238,7 @@ body {
         flex: none;
     }
 
-    .chapter-section h1 {
+    .chapter-section h2 {
         font-size: 26px !important;
     }
 
