@@ -405,21 +405,38 @@ function initFilm(film) {
     // Recalculate on resize so rotation/zoom changes are handled
     window.addEventListener('resize', () => go(current));
 
-    document.addEventListener('keydown', (e) => {
-        const section = document.getElementById(`events-${film}`);
-        const rect = section.getBoundingClientRect();
-        if (rect.top < window.innerHeight && rect.bottom > 0) {
-            if (e.key === 'ArrowRight') go(current + 1);
-            if (e.key === 'ArrowLeft')  go(current - 1);
-        }
-    });
-
     go(0);
+
+    return {
+        section: document.getElementById(`events-${film}`),
+        prev: () => go(current - 1),
+        next: () => go(current + 1)
+    };
+}
+
+// The carousel whose section contains the vertical centre of the viewport,
+// so arrow keys only ever move one carousel at a time.
+function activeCarousel(carousels) {
+    const mid = window.innerHeight / 2;
+    return carousels.find(c => {
+        const rect = c.section.getBoundingClientRect();
+        return rect.top <= mid && rect.bottom >= mid;
+    });
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    ['fotr', 'ttt', 'rotk'].forEach(film => {
+    const carousels = ['fotr', 'ttt', 'rotk'].map(film => {
         buildFilmCards(film);
-        initFilm(film);
+        return initFilm(film);
     });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        const active = activeCarousel(carousels);
+        if (!active) return;
+        if (e.key === 'ArrowRight') active.next();
+        else active.prev();
+    });
+
+    document.getElementById('eventCount').textContent = events.length;
 });

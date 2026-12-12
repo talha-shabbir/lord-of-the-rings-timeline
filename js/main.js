@@ -38,13 +38,3 @@ if (logoImg.complete) {
     logoImg.addEventListener('load', processLogo);
 }
 
-
-// Smooth scroll for all internal anchor links (e.g. href="#fotr-section")
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-    link.addEventListener('click', e => {
-        const target = document.querySelector(link.getAttribute('href'));
-        if (!target) return;
-        e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth' });
-    });
-});
